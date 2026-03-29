@@ -1,0 +1,1 @@
+CCUBED_CTF{reflected_xss_to_flag_redirect}
